@@ -62,3 +62,7 @@ O projeto segue boas práticas de separação em camadas (Controller, Service, R
 ## Banco H2
 - URL: http://localhost:8080/h2-console
 - JDBC: jdbc:h2:mem:testdb
+
+## 🧱 Arquitetura do Projeto
+
+![Diagrama de Arquitetura](docs/fluxo_pedido.png)
